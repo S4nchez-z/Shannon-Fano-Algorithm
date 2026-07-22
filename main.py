@@ -15,7 +15,7 @@ import networkx as nx
 from PIL import Image
 
 
-EXPECTED_SIZE = (100, 100)
+EXPECTED_SIZE = (200, 200)
 INPUT_DIR_DEFAULT = "test_images"
 DIR_DECODE_ENCODE = "1.Decode_encode"
 DIR_STATISTICS = "2.Statistics"
